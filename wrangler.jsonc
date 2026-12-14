@@ -1,0 +1,12 @@
+// Wrangler config for the Sheet Shop Worker. Deploy with: npm run deploy
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sheetshop",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  // slug -> seller config, demo data, and the image cache all live in one KV namespace.
+  "kv_namespaces": [{ "binding": "SHOP_KV", "id": "01c260367b744c52bd6af9640c75d1e0" }],
+  // Serves https://snacks.verydabeng.com (Cloudflare creates the DNS record for the custom domain).
+  "routes": [{ "pattern": "snacks.verydabeng.com", "custom_domain": true }]
+}

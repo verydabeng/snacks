@@ -1,0 +1,195 @@
+{
+  "tabs": {
+    "Settings": [
+      {
+        "key": "shop_name",
+        "value": "Auntie Mei's CNY Goodies"
+      },
+      {
+        "key": "whatsapp",
+        "value": ""
+      },
+      {
+        "key": "cutoff_date",
+        "value": "2027-02-03"
+      },
+      {
+        "key": "currency",
+        "value": "SGD"
+      },
+      {
+        "key": "notice",
+        "value": "Baked fresh daily in Tampines. Order by 3 Feb, collect or get delivery up to 5 Feb."
+      },
+      {
+        "key": "order_prefix",
+        "value": "CNY"
+      },
+      {
+        "key": "images_folder",
+        "value": "Snack Shop Photos"
+      }
+    ],
+    "Products": [
+      {
+        "sku": "PT-L",
+        "name": "Pineapple tarts",
+        "variant": "Large jar, 50 pcs",
+        "category": "Tarts",
+        "unit_price": 28,
+        "image": "pineapple-tarts.jpg",
+        "available": true,
+        "stock": 40
+      },
+      {
+        "sku": "PT-S",
+        "name": "Pineapple tarts",
+        "variant": "Small jar, 25 pcs",
+        "category": "Tarts",
+        "unit_price": 16,
+        "image": "pineapple-tarts-small.jpg",
+        "available": true,
+        "stock": null
+      },
+      {
+        "sku": "LL-M",
+        "name": "Love letters",
+        "variant": "Tin, 40 pcs",
+        "category": "Crispy",
+        "unit_price": 18,
+        "image": "love-letters.jpg",
+        "available": true,
+        "stock": 30
+      },
+      {
+        "sku": "KB-M",
+        "name": "Kueh bangkit",
+        "variant": "Jar, 60 pcs",
+        "category": "Cookies",
+        "unit_price": 20,
+        "image": "kueh-bangkit.jpg",
+        "available": true,
+        "stock": null
+      },
+      {
+        "sku": "AC-M",
+        "name": "Almond cookies",
+        "variant": "Jar, 50 pcs",
+        "category": "Cookies",
+        "unit_price": 18,
+        "image": "almond-cookies.jpg",
+        "available": true,
+        "stock": null
+      },
+      {
+        "sku": "PN-M",
+        "name": "Peanut cookies",
+        "variant": "Jar, 50 pcs",
+        "category": "Cookies",
+        "unit_price": 16,
+        "image": "peanut-cookies.jpg",
+        "available": true,
+        "stock": 5
+      },
+      {
+        "sku": "NG-1",
+        "name": "Nian gao",
+        "variant": "Whole cake, 500 g",
+        "category": "Others",
+        "unit_price": 12,
+        "image": "",
+        "available": true,
+        "stock": 0
+      }
+    ],
+    "Tiers": [
+      {
+        "sku": "PT-L",
+        "min_qty": 3,
+        "unit_price": 26
+      },
+      {
+        "sku": "PT-L",
+        "min_qty": 5,
+        "unit_price": 24
+      },
+      {
+        "sku": "LL-M",
+        "min_qty": 4,
+        "unit_price": 16.5
+      }
+    ],
+    "Bundles": [
+      {
+        "bundle_id": "DUO",
+        "type": "fixed",
+        "name": "CNY Duo",
+        "items": "PT-L x1, LL-M x1",
+        "pool": null,
+        "qty": null,
+        "price": 42,
+        "apply_to": null
+      },
+      {
+        "bundle_id": "TRIO",
+        "type": "pick_any",
+        "name": "Cookie trio",
+        "items": null,
+        "pool": "category:Cookies",
+        "qty": 3,
+        "price": 48,
+        "apply_to": "highest"
+      }
+    ],
+    "Fulfilment": [
+      {
+        "option": "Self pickup",
+        "fee": 0,
+        "free_above": null,
+        "note": "Tampines St 81, 10am-8pm"
+      },
+      {
+        "option": "Delivery",
+        "fee": 12,
+        "free_above": 120,
+        "note": "Islandwide, one address"
+      }
+    ],
+    "AddOns": [
+      {
+        "name": "Gift wrap",
+        "price": 2,
+        "per": "item",
+        "applies_to": null
+      },
+      {
+        "name": "Red packet card",
+        "price": 1.5,
+        "per": "order",
+        "applies_to": null
+      }
+    ],
+    "Discounts": [
+      {
+        "code": null,
+        "type": "percent",
+        "value": 5,
+        "min_spend": 150,
+        "stackable": false
+      },
+      {
+        "code": "EARLYBIRD",
+        "type": "amount",
+        "value": 8,
+        "min_spend": 60,
+        "stackable": false
+      }
+    ]
+  },
+  "remaining": {
+    "PT-L": 40,
+    "LL-M": 30,
+    "PN-M": 5,
+    "NG-1": 0
+  }
+}

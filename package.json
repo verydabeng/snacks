@@ -1,0 +1,27 @@
+{
+  "name": "sheetshop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One Cloudflare Worker that turns any seller's Google Sheet into a small order-taking shop.",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "lint:gs": "node scripts/check-apps-script.mjs",
+    "lint": "npm run typecheck && npm run lint:gs",
+    "test": "vitest run",
+    "check": "npm run lint && npm run test",
+    "bundle": "esbuild src/index.ts --bundle --format=esm --target=es2022 --outfile=dist/worker.js",
+    "dev": "wrangler dev",
+    "deploy": "npm run check && wrangler deploy",
+    "register": "node scripts/register-seller.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261211.1",
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.28.2",
+    "fast-check": "^4.11.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}
