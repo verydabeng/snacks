@@ -129,3 +129,15 @@ npm run register -- auntie-mei "https://script.google.com/macros/s/XXXX/exec" "<
 - Photos are served at their original size (no resizing without paid Cloudflare Images), so sellers should keep them under 2 MB.
 - Apps Script has daily quotas and adds about 1 to 2 seconds per uncached call. That's fine for a home bakery.
 - Bundles are tried in Sheet order (bundle 1, then 2…). The search covers every count of each bundle but not every possible way of assigning units across overlapping pools.
+
+## Colophon
+
+Sheet Shop is a small order-taking site for home bakers. Each seller's shop runs on her own Google Sheet: she manages products, prices, bundles, stock and orders in the Sheet, and the website just displays them.
+
+- **Data and backend:** a Google Sheet for each seller, with a short bound Apps Script (`Code.gs`) that serves the shop data, saves orders with a lock so stock can't be oversold, and supplies product photos from a Drive folder.
+- **Website:** one Cloudflare Worker written in TypeScript serves every shop at `snacks.verydabeng.com/{shop}`. Workers KV stores each seller's connection details and caches photos for 30 days.
+- **Pricing:** worked out on the server in cents, applying bundles first, then tiers or the unit price, add-ons, discounts and finally the delivery fee.
+- **Front end:** plain HTML, CSS and a little TypeScript with no framework. It uses the device's own system fonts in a red-and-gold CNY palette, and it's built for phones first.
+- **Payments:** none, on purpose. Each seller arranges payment and confirms orders directly with her customers.
+- **Tooling:** esbuild for bundling, Wrangler for deploys, and Vitest with fast-check for property-based tests on the pricing. There are 168 tests across 1,337 lines.
+- **Made by:** Beng Chung Chan in Singapore, for a friend's Chinese New Year snacks, December 2026. Built with an AI pair programmer.
